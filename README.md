@@ -6,6 +6,12 @@ This MATLAB app was developed for TU Dresden’s ReDynEs project to explore flyw
 
 This distribution runs in MATLAB and has been tested with **MATLAB R2025b**. It includes the App Designer interfaces, MATLAB P-code, reference designs and user manual. The figure files use Git Large File Storage (Git LFS).
 
+### Download a ZIP
+
+On the GitHub repository page, select **Code → Download ZIP** and extract the archive.
+
+### Clone with Git LFS
+
 With Git and Git LFS installed, run the following in a terminal to download the app and its figures.
 
 ```sh
@@ -17,7 +23,7 @@ git lfs pull
 
 ## Run it in MATLAB
 
-Set the MATLAB **Current Folder** to the cloned folder containing `ReDynEsGUI.prj`. In the **Command Window**, run:
+Set the MATLAB **Current Folder** to the extracted or cloned folder containing `ReDynEsGUI.prj`. In the **Command Window**, run:
 
 ```matlab
 openProject('ReDynEsGUI.prj');
@@ -33,3 +39,7 @@ Opening the project sets up the search path. The `main` command launches **ReDyn
 3. To explore a grid application, select **FCR reference design** or **FFR reference design**, then **Load reference design** in the new window.
 
 For a walkthrough with screenshots and explanations of the inputs and results, open the user manual. [PDF](user_manual/Design_Modification_User_Manual.pdf) · [Markdown](user_manual/Design_Modification_User_Manual.md)
+
+## Contact
+
+For more information about the app or the ReDynEs project, email [baumaschinen@tu-dresden.de](mailto:baumaschinen@tu-dresden.de).
