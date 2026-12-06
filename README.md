@@ -1,1 +1,35 @@
-# redynes-gui
+# ReDynEs Design Modification
+
+This MATLAB app was developed for TU Dresden’s ReDynEs project to explore flywheel energy storage designs. Enter the power, energy capacity and speed you need, then examine the resulting rotor and bearings, vibration behaviour, estimated cost and power losses. [ReDynEs project at TU Dresden](https://tu-dresden.de/ing/maschinenwesen/imd/bm/forschung/forschungsprojekte-1/redynes-nachwuchsforschergruppe)
+
+## Download the app
+
+This distribution runs in MATLAB and has been tested with **MATLAB R2025b**. It includes the App Designer interfaces, MATLAB P-code, reference designs and user manual. The figure files use Git Large File Storage (Git LFS).
+
+With Git and Git LFS installed, run the following in a terminal to download the app and its figures.
+
+```sh
+git lfs install
+git clone https://github.com/fatemeh-fgh/redynes-gui.git
+cd redynes-gui
+git lfs pull
+```
+
+## Run it in MATLAB
+
+Set the MATLAB **Current Folder** to the cloned folder containing `ReDynEsGUI.prj`. In the **Command Window**, run:
+
+```matlab
+openProject('ReDynEsGUI.prj');
+main
+```
+
+Opening the project sets up the search path. The `main` command launches **ReDynEs Design Modification** from the supplied `main.p` file. Close the app window before closing the project.
+
+## Try a first design
+
+1. Keep the default values under **System requirement** and select **Compute**.
+2. Review **Rotor design results** and **Bearing design results**. Select **Inspect** for a larger rotor drawing or **Loss assessment** for this design’s mechanical and auxiliary losses.
+3. To explore a grid application, select **FCR reference design** or **FFR reference design**, then **Load reference design** in the new window.
+
+For a walkthrough with screenshots and explanations of the inputs and results, open the user manual. [PDF](user_manual/Design_Modification_User_Manual.pdf) · [Markdown](user_manual/Design_Modification_User_Manual.md)

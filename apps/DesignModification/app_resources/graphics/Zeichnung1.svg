@@ -1,0 +1,576 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generiert durch Microsoft Visio, SVG Export Zeichnung1.svg Page-1 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="11.6929in" height="8.26772in"
+		viewBox="0 0 841.89 595.276" xml:space="preserve" color-interpolation-filters="sRGB" class="st20">
+	<v:documentProperties v:langID="1031" v:metric="true" v:viewMarkup="false">
+		<v:userDefs>
+			<v:ud v:nameU="msvSubprocessMaster" v:prompt="" v:val="VT4(Rectangle)"/>
+			<v:ud v:nameU="msvNoAutoConnect" v:val="VT0(1):26"/>
+		</v:userDefs>
+	</v:documentProperties>
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:#feffff}
+		.st2 {stroke:#000000;stroke-linecap:butt;stroke-width:3}
+		.st3 {fill:none;stroke:#000000;stroke-width:6}
+		.st4 {fill:#feffff;font-family:Calibri;font-size:0.833336em}
+		.st5 {fill:#000000}
+		.st6 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:3}
+		.st7 {marker-end:url(#mrkr4-15);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:3}
+		.st8 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.54347826086957}
+		.st9 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.25}
+		.st10 {marker-end:url(#mrkr4-40);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.25}
+		.st11 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.47169811320755}
+		.st12 {stroke:#000000;stroke-dasharray:2.25,4.5;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.25}
+		.st13 {fill:none;stroke:#000000;stroke-width:3}
+		.st14 {fill:#000000;font-family:Calibri;font-size:2.50001em;font-weight:bold}
+		.st15 {fill:none;stroke:none;stroke-width:0.25}
+		.st16 {fill:#000000;font-family:Calibri;font-size:3em;font-weight:bold}
+		.st17 {baseline-shift:-33.35%;font-size:0.667em}
+		.st18 {stroke:#000000;stroke-dasharray:15.75,11.25,0,11.25;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.25}
+		.st19 {fill:none;stroke:none;stroke-width:3}
+		.st20 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Markers">
+		<g id="lend4">
+			<path d="M 2 1 L 0 0 L 2 -1 L 2 1 " style="stroke:none"/>
+		</g>
+		<marker id="mrkr4-15" class="st8" v:arrowType="4" v:arrowSize="2" v:setback="3.68" refX="-3.68" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(-1.84,-1.84) "/>
+		</marker>
+		<marker id="mrkr4-40" class="st11" v:arrowType="4" v:arrowSize="2" v:setback="4.24" refX="-4.24" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(-2.12,-2.12) "/>
+		</marker>
+	</defs>
+	<g v:mID="0" v:index="1" v:groupContext="foregroundPage">
+		<v:userDefs>
+			<v:ud v:nameU="msvThemeOrder" v:val="VT0(0):26"/>
+		</v:userDefs>
+		<title>Zeichenblatt-1</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394"
+				v:shadowOffsetY="-8.50394"/>
+		<v:layer v:name="Allgemeine Symbole" v:index="0"/>
+		<v:layer v:name="Bemaßungen" v:index="1"/>
+		<g id="shape21-1" v:mID="21" v:groupContext="shape" v:layerMember="1" transform="translate(134.646,-481.89)">
+			<title>Durchmesser</title>
+			<v:userDefs>
+				<v:ud v:nameU="AntiScale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="CircleSize" v:val="VT0(0.098425196850394):24"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				<v:ud v:nameU="CircleSize" v:prompt="" v:val="VT0(0.34908105549086):1"/>
+			</v:userDefs>
+			<path d="M6.28 570.14 A12.5669 12.5669 -180 1 0 31.42 570.14 A12.5669 12.5669 -180 0 0 6.28 570.14 Z" class="st1"/>
+			<path d="M6.28 570.14 A12.5669 12.5669 -180 1 0 31.42 570.14 A12.5669 12.5669 -180 0 0 6.28 570.14" class="st2"/>
+			<path d="M6.28 586.9 L31.42 553.39" class="st2"/>
+		</g>
+		<g id="shape25-5" v:mID="25" v:groupContext="shape" transform="translate(69.0331,-281.272)">
+			<title>Rechteck</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<rect x="0" y="463.465" width="123.74" height="131.811" class="st3"/>
+		</g>
+		<g id="shape26-7" v:mID="26" v:groupContext="shape" transform="translate(303.307,-188.504)">
+			<title>Abgerundetes Rechteck.26</title>
+			<desc>Durchmesser</desc>
+			<v:userDefs>
+				<v:ud v:nameU="CTypeTopLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CTypeTopRightSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CTypeBotLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CTypeBotRightSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CornerLockHoriz" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CornerLockVert" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CornerLockDiag" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.068616254863625):1"/>
+				<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.068616254863625):1"/>
+				<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0.068616254863625):1"/>
+				<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0.068616254863625):1"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="130.313" cy="443.622" width="260.63" height="303.307"/>
+			<path d="M4.94 595.28 L255.69 595.28 A4.94029 4.94029 -180 0 0 260.63 590.34 L260.63 296.91 A4.94029 4.94029 -180 0 0
+						 255.69 291.97 L4.94 291.97 A4.94029 4.94029 -180 0 0 0 296.91 L0 590.34 A4.94029 4.94029 -180 0 0 4.94 595.28
+						 Z" class="st3"/>
+			<text x="103.5" y="446.62" class="st4" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Durchmesser</text>		</g>
+		<g id="shape33-10" v:mID="33" v:groupContext="shape" transform="translate(192.189,1020.47) rotate(180)">
+			<title>Liniendoppelpfeil.33</title>
+			<v:userDefs>
+				<v:ud v:nameU="Scale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="AntiScale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M5.67 592.44 L5.67 598.11 L0 595.28 L5.67 592.44 ZM128.41 592.44 L128.41 598.11 L134.08 595.28 L128.41 592.44
+						 Z" class="st5"/>
+			<path d="M5.67 592.44 L5.67 598.11 L0 595.28 L5.67 592.44" class="st6"/>
+			<path d="M128.41 592.44 L128.41 598.11 L134.08 595.28 L128.41 592.44" class="st6"/>
+			<path d="M5.67 595.28 L117.37 595.28" class="st7"/>
+		</g>
+		<g id="shape36-18" v:mID="36" v:groupContext="shape" transform="translate(797.953,777.402) rotate(180)">
+			<title>Rechteck.36</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<rect x="0" y="463.465" width="123.74" height="131.811" class="st3"/>
+		</g>
+		<g id="shape37-20" v:mID="37" v:groupContext="shape" transform="translate(1159.37,134.646) rotate(90)">
+			<title>Rechteck, auf gleicher Seite liegende Ecken abgerundet.37</title>
+			<v:userDefs>
+				<v:ud v:nameU="CTypeTopLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CTypeTopRightSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CTypeBotLeftSnip" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CTypeBotRightSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CornerLockHoriz" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CornerLockVert" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CornerLockDiag" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0):24"/>
+				<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0):24"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.04330726696143):1"/>
+				<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.04330726696143):1"/>
+			</v:userDefs>
+			<path d="M0 595.28 L226.77 595.28 L226.77 488.23 A3.11807 3.11807 -180 0 0 223.65 485.11 L3.12 485.11 A3.11807 3.11807
+						 -180 0 0 0 488.23 L0 595.28 Z" class="st3"/>
+		</g>
+		<g id="shape38-22" v:mID="38" v:groupContext="shape" transform="translate(-526.612,314.004) rotate(-90)">
+			<title>Rechteck, auf gleicher Seite liegende Ecken abgeschnitten</title>
+			<v:userDefs>
+				<v:ud v:nameU="CTypeTopLeftSnip" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CTypeTopRightSnip" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CTypeBotLeftSnip" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CTypeBotRightSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CornerLockHoriz" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CornerLockVert" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CornerLockDiag" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0):24"/>
+				<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0):24"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.078740157480314):1"/>
+				<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.078740157480314):1"/>
+			</v:userDefs>
+			<path d="M0 595.28 L131.81 595.28 L131.81 589.61 L126.14 583.94 L5.67 583.94 L0 589.61 L0 595.28 Z" class="st3"/>
+		</g>
+		<g id="shape39-24" v:mID="39" v:groupContext="shape" transform="translate(1393.23,182.126) rotate(90)">
+			<title>Rechteck, auf gleicher Seite liegende Ecken abgeschnitten.39</title>
+			<v:userDefs>
+				<v:ud v:nameU="CTypeTopLeftSnip" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CTypeTopRightSnip" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CTypeBotLeftSnip" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CTypeBotRightSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CornerLockHoriz" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CornerLockVert" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CornerLockDiag" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0):24"/>
+				<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0):24"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.078740157480314):1"/>
+				<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.078740157480314):1"/>
+			</v:userDefs>
+			<path d="M0 595.28 L131.81 595.28 L131.81 589.61 L126.14 583.94 L5.67 583.94 L0 589.61 L0 595.28 Z" class="st3"/>
+		</g>
+		<g id="shape40-26" v:mID="40" v:groupContext="shape" transform="translate(-292.13,368.504) rotate(-90)">
+			<title>Rechteck, auf gleicher Seite liegende Ecken abgerundet.40</title>
+			<v:userDefs>
+				<v:ud v:nameU="CTypeTopLeftSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CTypeTopRightSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CTypeBotLeftSnip" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CTypeBotRightSnip" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CornerLockHoriz" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="CornerLockVert" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="CornerLockDiag" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.15748031496063):24"/>
+				<v:ud v:nameU="BotLeftOffset" v:prompt="" v:val="VT0(0):24"/>
+				<v:ud v:nameU="BotRightOffset" v:prompt="" v:val="VT0(0):24"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="TopLeftOffset" v:prompt="" v:val="VT0(0.04330726696143):1"/>
+				<v:ud v:nameU="TopRightOffset" v:prompt="" v:val="VT0(0.04330726696143):1"/>
+			</v:userDefs>
+			<path d="M0 595.28 L226.77 595.28 L226.77 488.23 A3.11807 3.11807 -180 0 0 223.65 485.11 L3.12 485.11 A3.11807 3.11807
+						 -180 0 0 0 488.23 L0 595.28 Z" class="st3"/>
+		</g>
+		<g id="shape45-28" v:mID="45" v:groupContext="shape" transform="translate(563.811,1020.47) rotate(180)">
+			<title>Liniendoppelpfeil.45</title>
+			<v:userDefs>
+				<v:ud v:nameU="Scale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="AntiScale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M5.67 592.44 L5.67 598.11 L0 595.28 L5.67 592.44 ZM254.84 592.44 L254.84 598.11 L260.5 595.28 L254.84 592.44
+						 Z" class="st5"/>
+			<path d="M5.67 592.44 L5.67 598.11 L0 595.28 L5.67 592.44" class="st6"/>
+			<path d="M254.84 592.44 L254.84 598.11 L260.5 595.28 L254.84 592.44" class="st6"/>
+			<path d="M5.67 595.28 L243.8 595.28" class="st7"/>
+		</g>
+		<g id="shape46-35" v:mID="46" v:groupContext="shape" transform="translate(302.198,1020.47) rotate(180)">
+			<title>Liniendoppelpfeil.46</title>
+			<v:userDefs>
+				<v:ud v:nameU="Scale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="AntiScale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M5.67 592.44 L5.67 598.11 L0 595.28 L5.67 592.44 ZM102.64 592.44 L102.64 598.11 L108.3 595.28 L102.64 592.44
+						 Z" class="st5"/>
+			<path d="M5.67 592.44 L5.67 598.11 L0 595.28 L5.67 592.44" class="st9"/>
+			<path d="M102.64 592.44 L102.64 598.11 L108.3 595.28 L102.64 592.44" class="st9"/>
+			<path d="M5.67 595.28 L93.1 595.28" class="st10"/>
+		</g>
+		<g id="shape48-43" v:mID="48" v:groupContext="shape" transform="translate(809.291,1020.47) rotate(180)">
+			<title>Liniendoppelpfeil.48</title>
+			<v:userDefs>
+				<v:ud v:nameU="Scale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="AntiScale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M5.67 592.44 L5.67 598.11 L0 595.28 L5.67 592.44 ZM128.13 592.44 L128.13 598.11 L133.8 595.28 L128.13 592.44
+						 Z" class="st5"/>
+			<path d="M5.67 592.44 L5.67 598.11 L0 595.28 L5.67 592.44" class="st6"/>
+			<path d="M128.13 592.44 L128.13 598.11 L133.8 595.28 L128.13 592.44" class="st6"/>
+			<path d="M5.67 595.28 L117.09 595.28" class="st7"/>
+		</g>
+		<g id="shape49-50" v:mID="49" v:groupContext="shape" transform="translate(652.772,308.506) rotate(90)">
+			<title>Tabelle.49</title>
+			<path d="M0 595.28 L119.53 595.28" class="st12"/>
+		</g>
+		<g id="shape51-53" v:mID="51" v:groupContext="shape" transform="translate(788.031,367.897) rotate(90)">
+			<title>Tabelle.51</title>
+			<path d="M0 595.28 L58.67 595.28" class="st12"/>
+		</g>
+		<g id="shape52-56" v:mID="52" v:groupContext="shape" transform="translate(898.016,405.354) rotate(90)">
+			<title>Tabelle.52</title>
+			<path d="M0 595.28 L22.17 595.28" class="st12"/>
+		</g>
+		<g id="shape53-59" v:mID="53" v:groupContext="shape" transform="translate(1159.37,404.354) rotate(90)">
+			<title>Tabelle.53</title>
+			<path d="M0 595.28 L25.09 595.28" class="st12"/>
+		</g>
+		<g id="shape54-62" v:mID="54" v:groupContext="shape" transform="translate(1269.92,361.334) rotate(90)">
+			<title>Tabelle.54</title>
+			<path d="M0 595.28 L69.53 595.28" class="st12"/>
+		</g>
+		<g id="shape55-65" v:mID="55" v:groupContext="shape" transform="translate(1404.57,313.145) rotate(90)">
+			<title>Tabelle.55</title>
+			<path d="M0 595.28 L114.89 595.28" class="st12"/>
+		</g>
+		<g id="shape59-68" v:mID="59" v:groupContext="shape" transform="translate(551.827,669.022) rotate(135)">
+			<title>Am Mittelpunkt ziehbarer Kreis</title>
+			<desc>1</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="-5.68434E-14" cy="595.276" width="51.25" height="54" transform="rotate(-135)"/>
+			<path d="M-29.28 595.28 A29.2816 29.2816 0 0 1 29.28 595.28 A29.2816 29.2816 0 1 1 -29.28 595.28 Z" class="st13"/>
+			<text x="-428.53" y="-411.92" transform="rotate(-135)" class="st14" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>1</text>		</g>
+		<g id="shape64-71" v:mID="64" v:groupContext="shape" transform="translate(165.827,-486.224)">
+			<title>Tabelle.64</title>
+			<desc>D1</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="24.8031" cy="574.806" width="49.61" height="40.9386"/>
+			<rect x="0" y="554.337" width="49.6063" height="40.9386" class="st15"/>
+			<text x="7.37" y="585.61" class="st16" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>D<tspan dy="-0.289em"
+						class="st17" v:baseFontSize="36">1</tspan></text>		</g>
+		<g id="shape67-75" v:mID="67" v:groupContext="shape" transform="translate(709.285,341.494) rotate(112.532)">
+			<title>Linienpfeil</title>
+			<v:userDefs>
+				<v:ud v:nameU="Scale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="AntiScale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M68.1 590.06 L68.1 600.49 L74.49 595.28 L68.1 590.06 Z" class="st5"/>
+			<path d="M68.1 590.06 L68.1 600.49 L74.49 595.28 L68.1 590.06" class="st6"/>
+			<path d="M0 595.28 L57.06 595.28" class="st7"/>
+		</g>
+		<g id="shape68-81" v:mID="68" v:groupContext="shape" transform="translate(159.449,-481.89)">
+			<title>Tabelle.68</title>
+			<path d="M0 595.28 L50.31 595.28" class="st6"/>
+		</g>
+		<g id="shape69-84" v:mID="69" v:groupContext="shape" transform="translate(28.3465,-347.177)">
+			<title>Tabelle.69</title>
+			<path d="M0 595.28 L73.06 595.28" class="st18"/>
+		</g>
+		<g id="shape70-87" v:mID="70" v:groupContext="shape" transform="translate(160.404,-347.177)">
+			<title>Tabelle.70</title>
+			<path d="M0 595.28 L32.37 595.28" class="st18"/>
+		</g>
+		<g id="shape71-90" v:mID="71" v:groupContext="shape" transform="translate(276.378,-519.661)">
+			<title>Tabelle.71</title>
+			<desc>D2</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="24.8031" cy="579.567" width="49.61" height="31.4173"/>
+			<rect x="0" y="563.858" width="49.6063" height="31.4173" class="st15"/>
+			<text x="7.37" y="590.37" class="st16" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>D<tspan dy="-0.289em"
+						class="st17" v:baseFontSize="36">2</tspan></text>		</g>
+		<g id="shape72-94" v:mID="72" v:groupContext="shape" transform="translate(218.427,-132.035)">
+			<title>Tabelle.72</title>
+			<desc>h2</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="29.636" cy="579.472" width="59.28" height="31.6063"/>
+			<rect x="0" y="563.669" width="59.272" height="31.6063" class="st19"/>
+			<text x="13.89" y="590.27" class="st16" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>h<tspan
+						dy="-0.289em" class="st17" v:baseFontSize="36">2</tspan></text>		</g>
+		<g id="shape73-98" v:mID="73" v:groupContext="shape" transform="translate(409.183,-132.803)">
+			<title>Tabelle.73</title>
+			<desc>h3</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="24.4365" cy="579.472" width="48.88" height="31.6063"/>
+			<rect x="0" y="563.669" width="48.8729" height="31.6063" class="st15"/>
+			<text x="8.69" y="590.27" class="st16" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>h<tspan dy="-0.289em"
+						class="st17" v:baseFontSize="36">3</tspan></text>		</g>
+		<g id="shape74-102" v:mID="74" v:groupContext="shape" transform="translate(467.717,-540.26)">
+			<title>Tabelle.74</title>
+			<desc>D3</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="24.8031" cy="579.567" width="49.61" height="31.4173"/>
+			<rect x="0" y="563.858" width="49.6063" height="31.4173" class="st15"/>
+			<text x="7.37" y="590.37" class="st16" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>D<tspan dy="-0.289em"
+						class="st17" v:baseFontSize="36">3</tspan></text>		</g>
+		<g id="shape75-106" v:mID="75" v:groupContext="shape" transform="translate(106.467,-132.035)">
+			<title>Tabelle.75</title>
+			<desc>h1</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="24.4365" cy="579.472" width="48.88" height="31.6063"/>
+			<rect x="0" y="563.669" width="48.8729" height="31.6063" class="st15"/>
+			<text x="8.69" y="590.27" class="st16" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>h<tspan dy="-0.289em"
+						class="st17" v:baseFontSize="36">1</tspan></text>		</g>
+		<g id="shape76-110" v:mID="76" v:groupContext="shape" transform="translate(711.646,-132.958)">
+			<title>Tabelle.76</title>
+			<desc>hn</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="24.4365" cy="579.472" width="48.88" height="31.6063"/>
+			<rect x="0" y="563.669" width="48.8729" height="31.6063" class="st15"/>
+			<text x="8.33" y="590.27" class="st16" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>h<tspan dy="-0.289em"
+						class="st17" v:baseFontSize="36">n</tspan></text>		</g>
+		<g id="shape77-114" v:mID="77" v:groupContext="shape" transform="translate(657.638,-518.153)">
+			<title>Tabelle.77</title>
+			<desc>Dn-1</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="34.4409" cy="580.515" width="68.89" height="29.5208"/>
+			<rect x="0" y="565.755" width="68.8819" height="29.5208" class="st15"/>
+			<text x="6.89" y="591.32" class="st16" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>D<tspan dy="-0.289em"
+						class="st17" v:baseFontSize="36">n</tspan><tspan class="st17" v:baseFontSize="36">-</tspan><tspan
+						class="st17" v:baseFontSize="36">1</tspan></text>		</g>
+		<g id="shape78-120" v:mID="78" v:groupContext="shape" transform="translate(759.685,-467.129)">
+			<title>Tabelle.78</title>
+			<desc>Dn</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="24.8031" cy="580.515" width="49.61" height="29.5208"/>
+			<rect x="0" y="565.755" width="49.6063" height="29.5208" class="st15"/>
+			<text x="7.01" y="591.32" class="st16" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>D<tspan dy="-0.289em"
+						class="st17" v:baseFontSize="36">n</tspan></text>		</g>
+		<g id="shape79-124" v:mID="79" v:groupContext="shape" transform="translate(818.313,323.381) rotate(113.602)">
+			<title>Linienpfeil.79</title>
+			<v:userDefs>
+				<v:ud v:nameU="Scale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="AntiScale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M55.48 592.08 L55.48 598.47 L61.87 595.28 L55.48 592.08 Z" class="st5"/>
+			<path d="M55.48 592.08 L55.48 598.47 L61.87 595.28 L55.48 592.08" class="st6"/>
+			<path d="M0 595.28 L44.44 595.28" class="st7"/>
+		</g>
+		<g id="shape81-130" v:mID="81" v:groupContext="shape" transform="translate(272.835,-510.236)">
+			<title>Tabelle.81</title>
+			<path d="M0 595.28 L38.98 595.28" class="st6"/>
+		</g>
+		<g id="shape85-133" v:mID="85" v:groupContext="shape" transform="translate(946.646,409.158) rotate(125.386)">
+			<title>Linienpfeil.85</title>
+			<v:userDefs>
+				<v:ud v:nameU="Scale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="AntiScale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M41.47 592.08 L41.47 598.47 L47.87 595.28 L41.47 592.08 Z" class="st5"/>
+			<path d="M41.47 592.08 L41.47 598.47 L47.87 595.28 L41.47 592.08" class="st6"/>
+			<path d="M0 595.28 L30.43 595.28" class="st7"/>
+		</g>
+		<g id="shape86-139" v:mID="86" v:groupContext="shape" transform="translate(461.339,-530.835)">
+			<title>Tabelle.86</title>
+			<path d="M0 595.28 L48.9 595.28" class="st6"/>
+		</g>
+		<g id="shape89-142" v:mID="89" v:groupContext="shape" transform="translate(191.235,-347.176) rotate(-0.148123)">
+			<title>Tabelle.89</title>
+			<path d="M0 595.28 L25.76 595.28" class="st18"/>
+		</g>
+		<g id="shape93-145" v:mID="93" v:groupContext="shape" transform="translate(1150.34,409.157) rotate(122.708)">
+			<title>Linienpfeil.93</title>
+			<v:userDefs>
+				<v:ud v:nameU="Scale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="AntiScale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M49.64 592.08 L49.64 598.47 L56.03 595.28 L49.64 592.08 Z" class="st5"/>
+			<path d="M49.64 592.08 L49.64 598.47 L56.03 595.28 L49.64 592.08" class="st6"/>
+			<path d="M0 595.28 L38.6 595.28" class="st7"/>
+		</g>
+		<g id="shape94-151" v:mID="94" v:groupContext="shape" transform="translate(649.455,-507.78)">
+			<title>Tabelle.94</title>
+			<path d="M0 595.28 L70.54 595.28" class="st6"/>
+		</g>
+		<g id="shape95-154" v:mID="95" v:groupContext="shape" transform="translate(272.154,-347.22) rotate(-0.517709)">
+			<title>Tabelle.95</title>
+			<path d="M0 595.28 L123.84 595.28" class="st18"/>
+		</g>
+		<g id="shape97-157" v:mID="97" v:groupContext="shape" transform="translate(459.039,-348.362) rotate(-0.127819)">
+			<title>Tabelle.97</title>
+			<path d="M0 595.28 L133.75 595.28" class="st18"/>
+		</g>
+		<g id="shape99-160" v:mID="99" v:groupContext="shape" transform="translate(1302.08,372.516) rotate(113.147)">
+			<title>Linienpfeil.99</title>
+			<v:userDefs>
+				<v:ud v:nameU="Scale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="AntiScale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M41.03 592.08 L41.03 598.47 L47.42 595.28 L41.03 592.08 Z" class="st5"/>
+			<path d="M41.03 592.08 L41.03 598.47 L47.42 595.28 L41.03 592.08" class="st6"/>
+			<path d="M0 595.28 L29.99 595.28" class="st7"/>
+		</g>
+		<g id="shape100-166" v:mID="100" v:groupContext="shape" transform="translate(748.552,-456.724) rotate(-0.594119)">
+			<title>Tabelle.100</title>
+			<path d="M0 595.28 L53.15 595.28" class="st6"/>
+		</g>
+		<g id="shape101-169" v:mID="101" v:groupContext="shape" transform="translate(653.123,-348.661) rotate(1.90474E-05)">
+			<title>Tabelle.101</title>
+			<path d="M0 595.28 L54.38 595.28" class="st18"/>
+		</g>
+		<g id="shape102-172" v:mID="102" v:groupContext="shape" transform="translate(766.509,-348.661)">
+			<title>Tabelle.102</title>
+			<path d="M0 595.28 L56.54 595.28" class="st18"/>
+		</g>
+		<g id="shape60-175" v:mID="60" v:groupContext="shape" transform="translate(593.986,-154.276)">
+			<title>Tabelle.60</title>
+			<desc>...</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="24.4365" cy="579.472" width="48.88" height="31.6063"/>
+			<rect x="0" y="563.669" width="48.8729" height="31.6063" class="st15"/>
+			<text x="10.01" y="590.27" class="st16" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>...</text>		</g>
+		<g id="shape103-178" v:mID="103" v:groupContext="shape" transform="translate(593.986,1020.47) rotate(180)">
+			<title>Linienpfeil.103</title>
+			<v:userDefs>
+				<v:ud v:nameU="Scale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="AntiScale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M23.78 592.08 L23.78 598.47 L30.18 595.28 L23.78 592.08 Z" class="st5"/>
+			<path d="M23.78 592.08 L23.78 598.47 L30.18 595.28 L23.78 592.08" class="st6"/>
+			<path d="M0 595.28 L12.74 595.28" class="st7"/>
+		</g>
+		<g id="shape104-184" v:mID="104" v:groupContext="shape" transform="translate(642.859,-170.079)">
+			<title>Linienpfeil.104</title>
+			<v:userDefs>
+				<v:ud v:nameU="Scale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="AntiScale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(17):26"/>
+			</v:userDefs>
+			<path d="M23.98 592.08 L23.98 598.47 L30.37 595.28 L23.98 592.08 Z" class="st5"/>
+			<path d="M23.98 592.08 L23.98 598.47 L30.37 595.28 L23.98 592.08" class="st6"/>
+			<path d="M0 595.28 L12.94 595.28" class="st7"/>
+		</g>
+		<g id="shape107-190" v:mID="107" v:groupContext="shape" transform="translate(668.955,668.955) rotate(135)">
+			<title>Am Mittelpunkt ziehbarer Kreis.107</title>
+			<desc>2</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="5.68434E-14" cy="595.276" width="51.25" height="54" transform="rotate(-135)"/>
+			<path d="M-29.28 595.28 A29.2816 29.2816 0 0 1 29.28 595.28 A29.2816 29.2816 0 1 1 -29.28 595.28 Z" class="st13"/>
+			<text x="-428.53" y="-411.92" transform="rotate(-135)" class="st14" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>2</text>		</g>
+		<g id="shape108-193" v:mID="108" v:groupContext="shape" transform="translate(851.79,667.836) rotate(135)">
+			<title>Am Mittelpunkt ziehbarer Kreis.108</title>
+			<desc>3</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="-5.68434E-14" cy="595.276" width="51.25" height="54" transform="rotate(-135)"/>
+			<path d="M-29.28 595.28 A29.2816 29.2816 0 0 1 29.28 595.28 A29.2816 29.2816 0 1 1 -29.28 595.28 Z" class="st13"/>
+			<text x="-428.53" y="-411.92" transform="rotate(-135)" class="st14" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>3</text>		</g>
+		<g id="shape109-196" v:mID="109" v:groupContext="shape" transform="translate(1044.55,667.538) rotate(135)">
+			<title>Am Mittelpunkt ziehbarer Kreis.109</title>
+			<desc>...</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="-1.13687E-13" cy="595.276" width="51.25" height="54" transform="rotate(-135)"/>
+			<path d="M-29.28 595.28 A29.2816 29.2816 0 0 1 29.28 595.28 A29.2816 29.2816 0 1 1 -29.28 595.28 Z" class="st13"/>
+			<text x="-432.94" y="-411.92" transform="rotate(-135)" class="st14" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>...</text>		</g>
+		<g id="shape110-199" v:mID="110" v:groupContext="shape" transform="translate(1157.93,667.538) rotate(135)">
+			<title>Am Mittelpunkt ziehbarer Kreis.110</title>
+			<desc>n</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="1.13687E-13" cy="595.276" width="51.25" height="54" transform="rotate(-135)"/>
+			<path d="M-29.28 595.28 A29.2816 29.2816 0 0 1 29.28 595.28 A29.2816 29.2816 0 1 1 -29.28 595.28 Z" class="st13"/>
+			<text x="-428.97" y="-411.92" transform="rotate(-135)" class="st14" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>n</text>		</g>
+		<g id="shape111-202" v:mID="111" v:groupContext="shape" v:layerMember="1" transform="translate(248.032,-510.236)">
+			<title>Durchmesser.111</title>
+			<v:userDefs>
+				<v:ud v:nameU="AntiScale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="CircleSize" v:val="VT0(0.098425196850394):24"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				<v:ud v:nameU="CircleSize" v:prompt="" v:val="VT0(0.34908105549086):1"/>
+			</v:userDefs>
+			<path d="M6.28 570.14 A12.5669 12.5669 -180 1 0 31.42 570.14 A12.5669 12.5669 -180 0 0 6.28 570.14 Z" class="st1"/>
+			<path d="M6.28 570.14 A12.5669 12.5669 -180 1 0 31.42 570.14 A12.5669 12.5669 -180 0 0 6.28 570.14" class="st2"/>
+			<path d="M6.28 586.9 L31.42 553.39" class="st2"/>
+		</g>
+		<g id="shape112-206" v:mID="112" v:groupContext="shape" v:layerMember="1" transform="translate(436.535,-530.835)">
+			<title>Durchmesser.112</title>
+			<v:userDefs>
+				<v:ud v:nameU="AntiScale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="CircleSize" v:val="VT0(0.098425196850394):24"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				<v:ud v:nameU="CircleSize" v:prompt="" v:val="VT0(0.34908105549086):1"/>
+			</v:userDefs>
+			<path d="M6.28 570.14 A12.5669 12.5669 -180 1 0 31.42 570.14 A12.5669 12.5669 -180 0 0 6.28 570.14 Z" class="st1"/>
+			<path d="M6.28 570.14 A12.5669 12.5669 -180 1 0 31.42 570.14 A12.5669 12.5669 -180 0 0 6.28 570.14" class="st2"/>
+			<path d="M6.28 586.9 L31.42 553.39" class="st2"/>
+		</g>
+		<g id="shape113-210" v:mID="113" v:groupContext="shape" v:layerMember="1" transform="translate(624.652,-507.78)">
+			<title>Durchmesser.113</title>
+			<v:userDefs>
+				<v:ud v:nameU="AntiScale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="CircleSize" v:val="VT0(0.098425196850394):24"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				<v:ud v:nameU="CircleSize" v:prompt="" v:val="VT0(0.34908105549086):1"/>
+			</v:userDefs>
+			<path d="M6.28 570.14 A12.5669 12.5669 -180 1 0 31.42 570.14 A12.5669 12.5669 -180 0 0 6.28 570.14 Z" class="st1"/>
+			<path d="M6.28 570.14 A12.5669 12.5669 -180 1 0 31.42 570.14 A12.5669 12.5669 -180 0 0 6.28 570.14" class="st2"/>
+			<path d="M6.28 586.9 L31.42 553.39" class="st2"/>
+		</g>
+		<g id="shape114-214" v:mID="114" v:groupContext="shape" v:layerMember="1" transform="translate(729.921,-456.756)">
+			<title>Durchmesser.114</title>
+			<v:userDefs>
+				<v:ud v:nameU="AntiScale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="CircleSize" v:val="VT0(0.098425196850394):24"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				<v:ud v:nameU="CircleSize" v:prompt="" v:val="VT0(0.34908105549086):1"/>
+			</v:userDefs>
+			<path d="M6.28 570.14 A12.5669 12.5669 -180 1 0 31.42 570.14 A12.5669 12.5669 -180 0 0 6.28 570.14 Z" class="st1"/>
+			<path d="M6.28 570.14 A12.5669 12.5669 -180 1 0 31.42 570.14 A12.5669 12.5669 -180 0 0 6.28 570.14" class="st2"/>
+			<path d="M6.28 586.9 L31.42 553.39" class="st2"/>
+		</g>
+	</g>
+</svg>

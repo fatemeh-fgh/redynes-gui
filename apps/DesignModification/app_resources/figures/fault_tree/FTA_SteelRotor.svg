@@ -1,0 +1,952 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generiert durch Microsoft Visio, SVG Export FTA_SteelRotor_2.svg Page-1 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="8.48286in" height="2.95766in"
+		viewBox="0 0 610.766 212.952" xml:space="preserve" color-interpolation-filters="sRGB" class="st11">
+	<v:documentProperties v:langID="1031" v:metric="true" v:viewMarkup="false">
+		<v:userDefs>
+			<v:ud v:nameU="msvNoAutoConnect" v:val="VT0(1):26"/>
+		</v:userDefs>
+	</v:documentProperties>
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:none;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st2 {fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st3 {fill:#000000;font-family:Calibri;font-size:0.499992em}
+		.st4 {fill:#bfbfbf;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st5 {font-size:1em}
+		.st6 {marker-end:url(#mrkr4-46);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.239976}
+		.st7 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.14284489778425}
+		.st8 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.239976}
+		.st9 {fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st10 {fill:#000000;font-family:Calibri;font-size:0.499992em;font-weight:bold}
+		.st11 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Markers">
+		<g id="lend4">
+			<path d="M 2 1 L 0 0 L 2 -1 L 2 1 " style="stroke:none"/>
+		</g>
+		<marker id="mrkr4-46" class="st7" v:arrowType="4" v:arrowSize="0" v:setback="14.0012" refX="-14.001200120012" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(-7.000600060006,-7.000600060006) "/>
+		</marker>
+	</defs>
+	<g v:mID="0" v:index="1" v:groupContext="foregroundPage">
+		<title>Zeichenblatt-1</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394"
+				v:shadowOffsetY="-8.50394"/>
+		<v:layer v:name="Flussdiagramm" v:index="0"/>
+		<v:layer v:name="Verbinder" v:index="1"/>
+		<g id="shape434-1" v:mID="434" v:groupContext="shape" v:layerMember="0" transform="translate(18.375,-25.9153)">
+			<title>Prozess.434</title>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:prompt="" v:type="7" v:format="@" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="ProcessNumber" v:lbl="Prozessnummer" v:prompt="" v:type="2" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Owner" v:lbl="Besitzer" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Function" v:lbl="Funktionsname" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+				<v:cp v:nameU="StartDate" v:lbl="Startdatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="EndDate" v:lbl="Enddatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Status" v:lbl="Status" v:prompt="" v:type="4"
+						v:format=";Nicht begonnen;In Bearbeitung;Abgeschlossen;Zurückgestellt;Auf Eingabe wartend" v:sortKey=""
+						v:invis="false" v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="DefaultWidth" v:prompt="" v:val="VT0(0.98425196850394):24"/>
+				<v:ud v:nameU="DefaultHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+				<v:ud v:nameU="ResizeTxtHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+			</v:userDefs>
+			<rect x="0" y="44.2903" width="574.016" height="168.661" class="st1"/>
+		</g>
+		<g id="shape435-3" v:mID="435" v:groupContext="shape" v:layerMember="0" transform="translate(317.147,-183.78)">
+			<title>Prozess.435</title>
+			<desc>Cyclic loads</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:prompt="" v:type="7" v:format="@" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="ProcessNumber" v:lbl="Prozessnummer" v:prompt="" v:type="2" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Owner" v:lbl="Besitzer" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Function" v:lbl="Funktionsname" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+				<v:cp v:nameU="StartDate" v:lbl="Startdatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="EndDate" v:lbl="Enddatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Status" v:lbl="Status" v:prompt="" v:type="4"
+						v:format=";Nicht begonnen;In Bearbeitung;Abgeschlossen;Zurückgestellt;Auf Eingabe wartend" v:sortKey=""
+						v:invis="false" v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="DefaultWidth" v:prompt="" v:val="VT0(0.98425196850394):24"/>
+				<v:ud v:nameU="DefaultHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+				<v:ud v:nameU="ResizeTxtHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="33.1512" cy="209.325" width="66.31" height="7.25304"/>
+			<rect x="0" y="205.699" width="66.3024" height="7.25304" class="st2"/>
+			<text x="19.14" y="211.13" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Cyclic loads</text>		</g>
+		<g id="shape436-6" v:mID="436" v:groupContext="shape" v:layerMember="0" transform="translate(317.147,-168.356)">
+			<title>Prozess.436</title>
+			<desc>Temperature fluctuation of environment</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:prompt="" v:type="7" v:format="@" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="ProcessNumber" v:lbl="Prozessnummer" v:prompt="" v:type="2" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Owner" v:lbl="Besitzer" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Function" v:lbl="Funktionsname" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+				<v:cp v:nameU="StartDate" v:lbl="Startdatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="EndDate" v:lbl="Enddatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Status" v:lbl="Status" v:prompt="" v:type="4"
+						v:format=";Nicht begonnen;In Bearbeitung;Abgeschlossen;Zurückgestellt;Auf Eingabe wartend" v:sortKey=""
+						v:invis="false" v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="DefaultWidth" v:prompt="" v:val="VT0(0.98425196850394):24"/>
+				<v:ud v:nameU="DefaultHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+				<v:ud v:nameU="ResizeTxtHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="33.1512" cy="206.618" width="66.31" height="12.6672"/>
+			<rect x="0" y="200.284" width="66.3024" height="12.6672" class="st4"/>
+			<text x="3.13" y="204.82" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Temperature fluctuation <tspan
+						x="14.19" dy="1.2em" class="st5">of environment</tspan></text>		</g>
+		<g id="shape437-10" v:mID="437" v:groupContext="shape" v:layerMember="0" transform="translate(317.147,-151.408)">
+			<title>Prozess.437</title>
+			<desc>Material flaws</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:prompt="" v:type="7" v:format="@" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="ProcessNumber" v:lbl="Prozessnummer" v:prompt="" v:type="2" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Owner" v:lbl="Besitzer" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Function" v:lbl="Funktionsname" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+				<v:cp v:nameU="StartDate" v:lbl="Startdatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="EndDate" v:lbl="Enddatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Status" v:lbl="Status" v:prompt="" v:type="4"
+						v:format=";Nicht begonnen;In Bearbeitung;Abgeschlossen;Zurückgestellt;Auf Eingabe wartend" v:sortKey=""
+						v:invis="false" v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="DefaultWidth" v:prompt="" v:val="VT0(0.98425196850394):24"/>
+				<v:ud v:nameU="DefaultHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+				<v:ud v:nameU="ResizeTxtHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="33.1512" cy="209.325" width="66.31" height="7.25304"/>
+			<rect x="0" y="205.699" width="66.3024" height="7.25304" class="st2"/>
+			<text x="15.75" y="211.13" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Material flaws</text>		</g>
+		<g id="shape438-13" v:mID="438" v:groupContext="shape" v:layerMember="0" transform="translate(317.147,-141.398)">
+			<title>Prozess.438</title>
+			<desc>Manufacturing defects</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:prompt="" v:type="7" v:format="@" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="ProcessNumber" v:lbl="Prozessnummer" v:prompt="" v:type="2" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Owner" v:lbl="Besitzer" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Function" v:lbl="Funktionsname" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+				<v:cp v:nameU="StartDate" v:lbl="Startdatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="EndDate" v:lbl="Enddatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Status" v:lbl="Status" v:prompt="" v:type="4"
+						v:format=";Nicht begonnen;In Bearbeitung;Abgeschlossen;Zurückgestellt;Auf Eingabe wartend" v:sortKey=""
+						v:invis="false" v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="DefaultWidth" v:prompt="" v:val="VT0(0.98425196850394):24"/>
+				<v:ud v:nameU="DefaultHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+				<v:ud v:nameU="ResizeTxtHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="33.1512" cy="209.325" width="66.31" height="7.25304"/>
+			<rect x="0" y="205.699" width="66.3024" height="7.25304" class="st2"/>
+			<text x="5.47" y="211.13" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Manufacturing defects</text>		</g>
+		<g id="shape439-16" v:mID="439" v:groupContext="shape" v:layerMember="0" transform="translate(220.695,-138.475)">
+			<title>Prozess.439</title>
+			<desc>Overspeed</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:prompt="" v:type="7" v:format="@" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="ProcessNumber" v:lbl="Prozessnummer" v:prompt="" v:type="2" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Owner" v:lbl="Besitzer" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Function" v:lbl="Funktionsname" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+				<v:cp v:nameU="StartDate" v:lbl="Startdatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="EndDate" v:lbl="Enddatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Status" v:lbl="Status" v:prompt="" v:type="4"
+						v:format=";Nicht begonnen;In Bearbeitung;Abgeschlossen;Zurückgestellt;Auf Eingabe wartend" v:sortKey=""
+						v:invis="false" v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="DefaultWidth" v:prompt="" v:val="VT0(0.98425196850394):24"/>
+				<v:ud v:nameU="DefaultHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+				<v:ud v:nameU="ResizeTxtHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="33.1512" cy="209.325" width="66.31" height="7.25304"/>
+			<rect x="0" y="205.699" width="66.3024" height="7.25304" class="st2"/>
+			<text x="19.96" y="211.13" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Overspeed</text>		</g>
+		<g id="shape440-19" v:mID="440" v:groupContext="shape" v:layerMember="0" transform="translate(317.147,-125.24)">
+			<title>Prozess.440</title>
+			<desc>Deformation</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:prompt="" v:type="7" v:format="@" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="ProcessNumber" v:lbl="Prozessnummer" v:prompt="" v:type="2" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Owner" v:lbl="Besitzer" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Function" v:lbl="Funktionsname" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+				<v:cp v:nameU="StartDate" v:lbl="Startdatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="EndDate" v:lbl="Enddatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Status" v:lbl="Status" v:prompt="" v:type="4"
+						v:format=";Nicht begonnen;In Bearbeitung;Abgeschlossen;Zurückgestellt;Auf Eingabe wartend" v:sortKey=""
+						v:invis="false" v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="DefaultWidth" v:prompt="" v:val="VT0(0.98425196850394):24"/>
+				<v:ud v:nameU="DefaultHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+				<v:ud v:nameU="ResizeTxtHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="33.1512" cy="209.325" width="66.31" height="7.25304"/>
+			<rect x="0" y="205.699" width="66.3024" height="7.25304" class="st2"/>
+			<text x="17.58" y="211.13" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Deformation</text>		</g>
+		<g id="shape441-22" v:mID="441" v:groupContext="shape" v:layerMember="0" transform="translate(456.76,-149.99)">
+			<title>Prozess.441</title>
+			<desc>Burst</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:prompt="" v:type="7" v:format="@" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="ProcessNumber" v:lbl="Prozessnummer" v:prompt="" v:type="2" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Owner" v:lbl="Besitzer" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Function" v:lbl="Funktionsname" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+				<v:cp v:nameU="StartDate" v:lbl="Startdatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="EndDate" v:lbl="Enddatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Status" v:lbl="Status" v:prompt="" v:type="4"
+						v:format=";Nicht begonnen;In Bearbeitung;Abgeschlossen;Zurückgestellt;Auf Eingabe wartend" v:sortKey=""
+						v:invis="false" v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="DefaultWidth" v:prompt="" v:val="VT0(0.98425196850394):24"/>
+				<v:ud v:nameU="DefaultHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+				<v:ud v:nameU="ResizeTxtHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="26.4968" cy="209.325" width="53" height="7.25304"/>
+			<rect x="0" y="205.699" width="52.9937" height="7.25304" class="st2"/>
+			<text x="20.06" y="211.13" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Burst</text>		</g>
+		<g id="shape442-25" v:mID="442" v:groupContext="shape" v:layerMember="0" transform="translate(220.695,-112.484)">
+			<title>Prozess.442</title>
+			<desc>Temperature rise</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:prompt="" v:type="7" v:format="@" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="ProcessNumber" v:lbl="Prozessnummer" v:prompt="" v:type="2" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Owner" v:lbl="Besitzer" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Function" v:lbl="Funktionsname" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+				<v:cp v:nameU="StartDate" v:lbl="Startdatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="EndDate" v:lbl="Enddatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Status" v:lbl="Status" v:prompt="" v:type="4"
+						v:format=";Nicht begonnen;In Bearbeitung;Abgeschlossen;Zurückgestellt;Auf Eingabe wartend" v:sortKey=""
+						v:invis="false" v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="DefaultWidth" v:prompt="" v:val="VT0(0.98425196850394):24"/>
+				<v:ud v:nameU="DefaultHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+				<v:ud v:nameU="ResizeTxtHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="33.1512" cy="209.325" width="66.31" height="7.25304"/>
+			<rect x="0" y="205.699" width="66.3024" height="7.25304" class="st2"/>
+			<text x="12.05" y="211.13" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Temperature rise</text>		</g>
+		<g id="shape444-28" v:mID="444" v:groupContext="shape" v:layerMember="0" transform="translate(543.162,-129.414)">
+			<title>Prozess.444</title>
+			<desc>Rotor failure</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:prompt="" v:type="7" v:format="@" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="ProcessNumber" v:lbl="Prozessnummer" v:prompt="" v:type="2" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Owner" v:lbl="Besitzer" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Function" v:lbl="Funktionsname" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+				<v:cp v:nameU="StartDate" v:lbl="Startdatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="EndDate" v:lbl="Enddatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Status" v:lbl="Status" v:prompt="" v:type="4"
+						v:format=";Nicht begonnen;In Bearbeitung;Abgeschlossen;Zurückgestellt;Auf Eingabe wartend" v:sortKey=""
+						v:invis="false" v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="DefaultWidth" v:prompt="" v:val="VT0(0.98425196850394):24"/>
+				<v:ud v:nameU="DefaultHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+				<v:ud v:nameU="ResizeTxtHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="22.4882" cy="209.325" width="44.98" height="7.25304"/>
+			<rect x="0" y="205.699" width="44.9764" height="7.25304" class="st2"/>
+			<text x="7.12" y="211.13" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Rotor failure</text>		</g>
+		<g id="shape445-31" v:mID="445" v:groupContext="shape" v:layerMember="0" transform="translate(456.76,-104.577)">
+			<title>Prozess.445</title>
+			<desc>Detachment of flywheel and shaft</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:prompt="" v:type="7" v:format="@" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="ProcessNumber" v:lbl="Prozessnummer" v:prompt="" v:type="2" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Owner" v:lbl="Besitzer" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Function" v:lbl="Funktionsname" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+				<v:cp v:nameU="StartDate" v:lbl="Startdatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="EndDate" v:lbl="Enddatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Status" v:lbl="Status" v:prompt="" v:type="4"
+						v:format=";Nicht begonnen;In Bearbeitung;Abgeschlossen;Zurückgestellt;Auf Eingabe wartend" v:sortKey=""
+						v:invis="false" v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="DefaultWidth" v:prompt="" v:val="VT0(0.98425196850394):24"/>
+				<v:ud v:nameU="DefaultHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+				<v:ud v:nameU="ResizeTxtHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="26.4968" cy="205.894" width="53" height="14.1147"/>
+			<rect x="0" y="198.837" width="52.9937" height="14.1147" class="st2"/>
+			<text x="8.23" y="204.09" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Detachment of <tspan
+						x="4.09" dy="1.2em" class="st5">flywheel and shaft</tspan></text>		</g>
+		<g id="shape447-35" v:mID="447" v:groupContext="shape" v:layerMember="0" transform="translate(391.603,-177.994)">
+			<title>ODER- Gatter.447</title>
+			<desc>≥ 1</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:type="7" v:format="@" v:langID="1031"/>
+				<v:cp v:nameU="Duration" v:lbl="Dauer" v:type="2" v:langID="1031"/>
+				<v:cp v:nameU="Resources" v:lbl="Ressourcen" v:langID="1031"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="6.04726" cy="208.416" width="12.1" height="9.07089"/>
+			<path d="M5.24 203.88 A9.9419 9.32053 0 0 1 12.09 208.42 A9.2352 8.658 0 0 1 5.24 212.95 L0 212.95 A12.1147 11.3575 -180
+						 0 0 -0 203.88 L5.24 203.88 Z" class="st2"/>
+			<text x="2.35" y="210.82" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>≥ 1</text>		</g>
+		<g id="shape448-38" v:mID="448" v:groupContext="shape" v:layerMember="0" transform="translate(391.603,-145.65)">
+			<title>ODER- Gatter.448</title>
+			<desc>≥ 1</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:type="7" v:format="@" v:langID="1031"/>
+				<v:cp v:nameU="Duration" v:lbl="Dauer" v:type="2" v:langID="1031"/>
+				<v:cp v:nameU="Resources" v:lbl="Ressourcen" v:langID="1031"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="6.04726" cy="208.416" width="12.1" height="9.07089"/>
+			<path d="M5.24 203.88 A9.9419 9.32053 0 0 1 12.09 208.42 A9.2352 8.658 0 0 1 5.24 212.95 L0 212.95 A12.1147 11.3575 -180
+						 0 0 -0 203.88 L5.24 203.88 Z" class="st2"/>
+			<text x="2.35" y="210.82" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>≥ 1</text>		</g>
+		<g id="shape450-41" v:mID="450" v:groupContext="shape" v:layerMember="1" transform="translate(380.942,-159.552)">
+			<title>Dynamischer Verbinder.450</title>
+			<path d="M2.51 217.47 L5.16 217.47 L5.16 222.61 L8.31 222.61" class="st6"/>
+		</g>
+		<g id="shape451-47" v:mID="451" v:groupContext="shape" v:layerMember="1" transform="translate(380.942,-140.374)">
+			<title>Dynamischer Verbinder.451</title>
+			<path d="M2.51 208.3 L5.16 208.3 L5.16 203.43 L11.67 203.43" class="st8"/>
+		</g>
+		<g id="shape452-50" v:mID="452" v:groupContext="shape" v:layerMember="1" transform="translate(380.942,-191.911)">
+			<title>Dynamischer Verbinder.452</title>
+			<path d="M2.51 217.46 L5.16 217.46 L5.16 222.62 L8.31 222.62" class="st6"/>
+		</g>
+		<g id="shape453-55" v:mID="453" v:groupContext="shape" v:layerMember="1" transform="translate(380.942,-171.379)">
+			<title>Dynamischer Verbinder.453</title>
+			<path d="M2.51 209.64 L5.16 209.64 L5.16 202.09 L11.67 202.09" class="st8"/>
+		</g>
+		<g id="shape454-58" v:mID="454" v:groupContext="shape" v:layerMember="0" transform="translate(413.241,-165.522)">
+			<title>Verzögerung.454</title>
+			<desc>&#38;</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:type="7" v:format="@" v:langID="1031"/>
+				<v:cp v:nameU="Duration" v:lbl="Dauer" v:type="2" v:langID="1031"/>
+				<v:cp v:nameU="Resources" v:lbl="Ressourcen" v:langID="1031"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="6.04726" cy="208.416" width="12.1" height="9.07089"/>
+			<path d="M0 203.88 L7.56 203.88 A4.53545 4.53545 0 0 1 7.56 212.95 L0 212.95 L0 203.88 Z" class="st2"/>
+			<text x="4" y="210.82" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>&#38;</text>		</g>
+		<g id="shape455-61" v:mID="455" v:groupContext="shape" v:layerMember="1" transform="translate(401.383,-183.38)">
+			<title>Dynamischer Verbinder.455</title>
+			<path d="M2.31 213.8 L7.63 213.8 L7.63 226.27 L8.5 226.27" class="st6"/>
+		</g>
+		<g id="shape456-66" v:mID="456" v:groupContext="shape" v:layerMember="1" transform="translate(401.383,-150.185)">
+			<title>Dynamischer Verbinder.456</title>
+			<path d="M2.31 212.95 L7.63 212.95 L7.63 193.08 L11.86 193.08" class="st8"/>
+		</g>
+		<g id="shape458-69" v:mID="458" v:groupContext="shape" v:layerMember="0" transform="translate(436.107,-149.081)">
+			<title>ODER- Gatter.458</title>
+			<desc>≥ 1</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:type="7" v:format="@" v:langID="1031"/>
+				<v:cp v:nameU="Duration" v:lbl="Dauer" v:type="2" v:langID="1031"/>
+				<v:cp v:nameU="Resources" v:lbl="Ressourcen" v:langID="1031"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="6.04726" cy="208.416" width="12.1" height="9.07089"/>
+			<path d="M5.24 203.88 A9.9419 9.32053 0 0 1 12.09 208.42 A9.2352 8.658 0 0 1 5.24 212.95 L0 212.95 A12.1147 11.3575 -180
+						 0 0 -0 203.88 L5.24 203.88 Z" class="st2"/>
+			<text x="2.35" y="210.82" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>≥ 1</text>		</g>
+		<g id="shape459-72" v:mID="459" v:groupContext="shape" v:layerMember="0" transform="translate(296.832,-124.273)">
+			<title>ODER- Gatter.459</title>
+			<desc>≥ 1</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:type="7" v:format="@" v:langID="1031"/>
+				<v:cp v:nameU="Duration" v:lbl="Dauer" v:type="2" v:langID="1031"/>
+				<v:cp v:nameU="Resources" v:lbl="Ressourcen" v:langID="1031"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="6.04726" cy="208.416" width="12.1" height="9.07089"/>
+			<path d="M5.24 203.88 A9.9419 9.32053 0 0 1 12.09 208.42 A9.2352 8.658 0 0 1 5.24 212.95 L0 212.95 A12.1147 11.3575 -180
+						 0 0 -0 203.88 L5.24 203.88 Z" class="st2"/>
+			<text x="2.35" y="210.82" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>≥ 1</text>		</g>
+		<g id="shape460-75" v:mID="460" v:groupContext="shape" v:layerMember="1" transform="translate(305.95,-121.751)">
+			<title>Dynamischer Verbinder.460</title>
+			<path d="M2.98 205.89 L5.63 205.89 L5.63 205.84 L7.84 205.84" class="st6"/>
+		</g>
+		<g id="shape461-80" v:mID="461" v:groupContext="shape" v:layerMember="1" transform="translate(285.206,-143.676)">
+			<title>Dynamischer Verbinder.461</title>
+			<path d="M1.79 214.53 L7.11 214.53 L7.11 225.55 L9.02 225.55" class="st6"/>
+		</g>
+		<g id="shape462-85" v:mID="462" v:groupContext="shape" v:layerMember="1" transform="translate(285.206,-114.239)">
+			<title>Dynamischer Verbinder.462</title>
+			<path d="M1.79 211.08 L7.11 211.08 L7.11 200.65 L9.02 200.65" class="st6"/>
+		</g>
+		<g id="shape464-90" v:mID="464" v:groupContext="shape" v:layerMember="1" transform="translate(383.449,-128.867)">
+			<title>Dynamischer Verbinder.464</title>
+			<path d="M0 212.95 L47.37 212.95 L47.37 188.49 L53.66 188.49" class="st8"/>
+		</g>
+		<g id="shape465-93" v:mID="465" v:groupContext="shape" v:layerMember="1" transform="translate(424.137,-170.057)">
+			<title>Dynamischer Verbinder.465</title>
+			<path d="M1.2 212.95 L6.51 212.95 L6.51 229.68 L9.61 229.68" class="st6"/>
+		</g>
+		<g id="shape466-98" v:mID="466" v:groupContext="shape" v:layerMember="1" transform="translate(445.394,-146.529)">
+			<title>Dynamischer Verbinder.466</title>
+			<path d="M2.81 205.87 L8.01 205.87" class="st6"/>
+		</g>
+		<g id="shape467-103" v:mID="467" v:groupContext="shape" v:layerMember="0" transform="translate(522.942,-128.505)">
+			<title>ODER- Gatter.467</title>
+			<desc>≥ 1</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:type="7" v:format="@" v:langID="1031"/>
+				<v:cp v:nameU="Duration" v:lbl="Dauer" v:type="2" v:langID="1031"/>
+				<v:cp v:nameU="Resources" v:lbl="Ressourcen" v:langID="1031"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="6.04726" cy="208.416" width="12.1" height="9.07089"/>
+			<path d="M5.24 203.88 A9.9419 9.32053 0 0 1 12.09 208.42 A9.2352 8.658 0 0 1 5.24 212.95 L0 212.95 A12.1147 11.3575 -180
+						 0 0 -0 203.88 L5.24 203.88 Z" class="st2"/>
+			<text x="2.35" y="210.82" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>≥ 1</text>		</g>
+		<g id="shape468-106" v:mID="468" v:groupContext="shape" v:layerMember="1" transform="translate(509.754,-152.824)">
+			<title>Dynamischer Verbinder.468</title>
+			<path d="M0 212.95 L5.31 212.95 L5.31 233.02 L14.19 233.02" class="st8"/>
+		</g>
+		<g id="shape469-109" v:mID="469" v:groupContext="shape" v:layerMember="1" transform="translate(509.754,-111.634)">
+			<title>Dynamischer Verbinder.469</title>
+			<path d="M0 212.95 L5.31 212.95 L5.31 191.83 L10.83 191.83" class="st6"/>
+		</g>
+		<g id="shape470-114" v:mID="470" v:groupContext="shape" v:layerMember="1" transform="translate(532.013,-125.954)">
+			<title>Dynamischer Verbinder.470</title>
+			<path d="M3.02 205.87 L11.15 205.87" class="st8"/>
+		</g>
+		<g id="shape471-117" v:mID="471" v:groupContext="shape" v:layerMember="0" transform="translate(108.642,-34.4416)">
+			<title>Prozess.598</title>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:prompt="" v:type="7" v:format="@" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="ProcessNumber" v:lbl="Prozessnummer" v:prompt="" v:type="2" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Owner" v:lbl="Besitzer" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Function" v:lbl="Funktionsname" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+				<v:cp v:nameU="StartDate" v:lbl="Startdatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="EndDate" v:lbl="Enddatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Status" v:lbl="Status" v:prompt="" v:type="4"
+						v:format=";Nicht begonnen;In Bearbeitung;Abgeschlossen;Zurückgestellt;Auf Eingabe wartend" v:sortKey=""
+						v:invis="false" v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="DefaultWidth" v:prompt="" v:val="VT0(0.98425196850394):24"/>
+				<v:ud v:nameU="DefaultHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+				<v:ud v:nameU="ResizeTxtHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+			</v:userDefs>
+			<rect x="0" y="159.824" width="356.898" height="53.1272" class="st2"/>
+		</g>
+		<g id="shape472-119" v:mID="472" v:groupContext="shape" v:layerMember="0" transform="translate(24.753,-34.4416)">
+			<title>Prozess.567</title>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:prompt="" v:type="7" v:format="@" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="ProcessNumber" v:lbl="Prozessnummer" v:prompt="" v:type="2" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Owner" v:lbl="Besitzer" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Function" v:lbl="Funktionsname" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+				<v:cp v:nameU="StartDate" v:lbl="Startdatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="EndDate" v:lbl="Enddatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Status" v:lbl="Status" v:prompt="" v:type="4"
+						v:format=";Nicht begonnen;In Bearbeitung;Abgeschlossen;Zurückgestellt;Auf Eingabe wartend" v:sortKey=""
+						v:invis="false" v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="DefaultWidth" v:prompt="" v:val="VT0(0.98425196850394):24"/>
+				<v:ud v:nameU="DefaultHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+				<v:ud v:nameU="ResizeTxtHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+			</v:userDefs>
+			<rect x="0" y="159.824" width="71.1606" height="53.1272" class="st2"/>
+		</g>
+		<g id="shape473-121" v:mID="473" v:groupContext="shape" v:layerMember="0" transform="translate(27.2466,-53.5852)">
+			<title>Verzögerung.568</title>
+			<desc>&#38;</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:type="7" v:format="@" v:langID="1031"/>
+				<v:cp v:nameU="Duration" v:lbl="Dauer" v:type="2" v:langID="1031"/>
+				<v:cp v:nameU="Resources" v:lbl="Ressourcen" v:langID="1031"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="6.04726" cy="208.416" width="12.1" height="9.07089"/>
+			<path d="M0 203.88 L7.56 203.88 A4.53545 4.53545 0 0 1 7.56 212.95 L0 212.95 L0 203.88 Z" class="st2"/>
+			<text x="4" y="210.22" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>&#38;</text>		</g>
+		<g id="shape474-124" v:mID="474" v:groupContext="shape" v:layerMember="0" transform="translate(43.001,-54.2286)">
+			<title>Tabelle.474</title>
+			<desc>AND</desc>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="9.19134" cy="209.345" width="18.39" height="7.21417"/>
+			<rect x="0" y="205.737" width="18.3827" height="7.21417" class="st9"/>
+			<text x="2" y="211.14" class="st3" v:langID="1031"><v:paragraph/><v:tabList/>AND</text>		</g>
+		<g id="shape475-127" v:mID="475" v:groupContext="shape" v:layerMember="0" transform="translate(43.5679,-66.6164)">
+			<title>Tabelle.475</title>
+			<desc>OR</desc>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="9.19134" cy="209.345" width="18.39" height="7.21417"/>
+			<rect x="0" y="205.737" width="18.3827" height="7.21417" class="st9"/>
+			<text x="2" y="211.14" class="st3" v:langID="1031"><v:paragraph/><v:tabList/>OR</text>		</g>
+		<g id="shape476-130" v:mID="476" v:groupContext="shape" v:layerMember="0" transform="translate(27.2466,-65.7742)">
+			<title>ODER- Gatter.481</title>
+			<desc>≥ 1</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:type="7" v:format="@" v:langID="1031"/>
+				<v:cp v:nameU="Duration" v:lbl="Dauer" v:type="2" v:langID="1031"/>
+				<v:cp v:nameU="Resources" v:lbl="Ressourcen" v:langID="1031"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="6.04726" cy="208.416" width="12.1" height="9.07089"/>
+			<path d="M5.24 203.88 A9.9419 9.32053 0 0 1 12.09 208.42 A9.2352 8.658 0 0 1 5.24 212.95 L0 212.95 A12.1147 11.3575 -180
+						 0 0 -0 203.88 L5.24 203.88 Z" class="st2"/>
+			<text x="2.35" y="210.22" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>≥ 1</text>		</g>
+		<g id="shape477-133" v:mID="477" v:groupContext="shape" v:layerMember="0" transform="translate(27.0262,-40.3389)">
+			<title>Prozess.485</title>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:prompt="" v:type="7" v:format="@" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="ProcessNumber" v:lbl="Prozessnummer" v:prompt="" v:type="2" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Owner" v:lbl="Besitzer" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Function" v:lbl="Funktionsname" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+				<v:cp v:nameU="StartDate" v:lbl="Startdatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="EndDate" v:lbl="Enddatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Status" v:lbl="Status" v:prompt="" v:type="4"
+						v:format=";Nicht begonnen;In Bearbeitung;Abgeschlossen;Zurückgestellt;Auf Eingabe wartend" v:sortKey=""
+						v:invis="false" v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="DefaultWidth" v:prompt="" v:val="VT0(0.98425196850394):24"/>
+				<v:ud v:nameU="DefaultHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+				<v:ud v:nameU="ResizeTxtHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+			</v:userDefs>
+			<rect x="0" y="206.887" width="12.0945" height="6.06466" class="st4"/>
+		</g>
+		<g id="shape478-135" v:mID="478" v:groupContext="shape" v:layerMember="0" transform="translate(42.664,-39.9452)">
+			<title>Tabelle.478</title>
+			<desc>Failure caused by other components</desc>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.4882" cy="209.345" width="50.98" height="7.21417"/>
+			<rect x="0" y="205.737" width="50.9764" height="7.21417" class="st9"/>
+			<text x="2" y="207.54" class="st3" v:langID="1031"><v:paragraph/><v:tabList/>Failure caused by <tspan x="2" dy="1.2em"
+						class="st5">other components</tspan></text>		</g>
+		<g id="shape479-139" v:mID="479" v:groupContext="shape" v:layerMember="0" transform="translate(24.9711,-79.6602)">
+			<title>Tabelle.479</title>
+			<desc>Legend:</desc>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.4882" cy="209.345" width="50.98" height="7.21417"/>
+			<rect x="0" y="205.737" width="50.9764" height="7.21417" class="st9"/>
+			<text x="2" y="211.14" class="st10" v:langID="1031"><v:paragraph/><v:tabList/>Legend:</text>		</g>
+		<g id="shape480-142" v:mID="480" v:groupContext="shape" v:layerMember="0" transform="translate(110.975,-78.9373)">
+			<title>Tabelle.480</title>
+			<desc>Sources:</desc>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.4882" cy="209.345" width="50.98" height="7.21417"/>
+			<rect x="0" y="205.737" width="50.9764" height="7.21417" class="st9"/>
+			<text x="2" y="211.14" class="st10" v:langID="1031"><v:paragraph/><v:tabList/>Sources:</text>		</g>
+		<g id="shape481-145" v:mID="481" v:groupContext="shape" v:layerMember="0" transform="translate(110.975,-18.12)">
+			<title>Tabelle.481</title>
+			<desc>(1) G. Genta, Kinetic Energy Storage: Theory and Practice of ...</desc>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197" v:verticalAlign="0"/>
+			<v:textRect cx="177.283" cy="182.238" width="354.57" height="61.4268"/>
+			<rect x="0" y="151.525" width="354.565" height="61.4268" class="st9"/>
+			<text x="2" y="158.93" class="st3" v:langID="1031"><v:paragraph/><v:tabList/>(1) G. Genta, Kinetic Energy Storage: Theory and Practice of Advanced Flywheel Systems, Butterworths, London Boston, 1985.<v:newlineChar/><tspan
+						x="2" dy="1.2em" class="st5">(2) D. Bender, Recommended Practices for the Safe Design and Operation of Flywheels, Tech. Rep. SAND2015</tspan>-10759, Sandia National <tspan
+						x="2" dy="1.2em" class="st5">Laboratories, https://www.osti.gov/servlets/purl/1331512 (2015)<v:newlineChar/><v:paragraph/></tspan><tspan
+						x="2" dy="1.2em" class="st5">(3)  R. vor dem Esche, Safety of Flywheel Storage Systems (2016). doi:10.13140/RG.2.2.12482.99524.</tspan></text>		</g>
+		<g id="shape490-151" v:mID="490" v:groupContext="shape" v:layerMember="0" transform="translate(121.84,-101.742)">
+			<title>Prozess.490</title>
+			<desc>Failure of cooling system (auxilliary system)</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:prompt="" v:type="7" v:format="@" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="ProcessNumber" v:lbl="Prozessnummer" v:prompt="" v:type="2" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Owner" v:lbl="Besitzer" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Function" v:lbl="Funktionsname" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+				<v:cp v:nameU="StartDate" v:lbl="Startdatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="EndDate" v:lbl="Enddatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Status" v:lbl="Status" v:prompt="" v:type="4"
+						v:format=";Nicht begonnen;In Bearbeitung;Abgeschlossen;Zurückgestellt;Auf Eingabe wartend" v:sortKey=""
+						v:invis="false" v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="DefaultWidth" v:prompt="" v:val="VT0(0.98425196850394):24"/>
+				<v:ud v:nameU="DefaultHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+				<v:ud v:nameU="ResizeTxtHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="33.1512" cy="205.894" width="66.31" height="14.1147"/>
+			<rect x="0" y="198.837" width="66.3024" height="14.1147" class="st2"/>
+			<text x="2.92" y="204.09" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Failure of cooling system<v:newlineChar/><tspan
+						x="11.15" dy="1.2em" class="st5">(auxilliary system)</tspan></text>		</g>
+		<g id="shape491-155" v:mID="491" v:groupContext="shape" v:layerMember="0" transform="translate(121.974,-141.506)">
+			<title>Prozess.532</title>
+			<desc>Failure in control of e-machine</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:prompt="" v:type="7" v:format="@" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="ProcessNumber" v:lbl="Prozessnummer" v:prompt="" v:type="2" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Owner" v:lbl="Besitzer" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Function" v:lbl="Funktionsname" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+				<v:cp v:nameU="StartDate" v:lbl="Startdatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="EndDate" v:lbl="Enddatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Status" v:lbl="Status" v:prompt="" v:type="4"
+						v:format=";Nicht begonnen;In Bearbeitung;Abgeschlossen;Zurückgestellt;Auf Eingabe wartend" v:sortKey=""
+						v:invis="false" v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="DefaultWidth" v:prompt="" v:val="VT0(0.98425196850394):24"/>
+				<v:ud v:nameU="DefaultHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+				<v:ud v:nameU="ResizeTxtHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="33.1512" cy="205.393" width="66.31" height="15.1181"/>
+			<rect x="0" y="197.834" width="66.3024" height="15.1181" class="st4"/>
+			<text x="9.3" y="203.59" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Failure in control of <v:newlineChar/><tspan
+						x="20.3" dy="1.2em" class="st5">e</tspan>-machine</text>		</g>
+		<g id="shape492-159" v:mID="492" v:groupContext="shape" v:layerMember="0" transform="translate(121.974,-131.418)">
+			<title>Prozess.533</title>
+			<desc>No safety coupling used</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:prompt="" v:type="7" v:format="@" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="ProcessNumber" v:lbl="Prozessnummer" v:prompt="" v:type="2" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Owner" v:lbl="Besitzer" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Function" v:lbl="Funktionsname" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+				<v:cp v:nameU="StartDate" v:lbl="Startdatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="EndDate" v:lbl="Enddatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Status" v:lbl="Status" v:prompt="" v:type="4"
+						v:format=";Nicht begonnen;In Bearbeitung;Abgeschlossen;Zurückgestellt;Auf Eingabe wartend" v:sortKey=""
+						v:invis="false" v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="DefaultWidth" v:prompt="" v:val="VT0(0.98425196850394):24"/>
+				<v:ud v:nameU="DefaultHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+				<v:ud v:nameU="ResizeTxtHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="33.1512" cy="209.325" width="66.31" height="7.25304"/>
+			<rect x="0" y="205.699" width="66.3024" height="7.25304" class="st4"/>
+			<text x="4.03" y="211.13" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>No safety coupling used</text>		</g>
+		<g id="shape493-162" v:mID="493" v:groupContext="shape" v:layerMember="0" transform="translate(200.281,-137.902)">
+			<title>Verzögerung.535</title>
+			<desc>&#38;</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:type="7" v:format="@" v:langID="1031"/>
+				<v:cp v:nameU="Duration" v:lbl="Dauer" v:type="2" v:langID="1031"/>
+				<v:cp v:nameU="Resources" v:lbl="Ressourcen" v:langID="1031"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="6.04726" cy="208.416" width="12.1" height="9.07089"/>
+			<path d="M0 203.88 L7.56 203.88 A4.53545 4.53545 0 0 1 7.56 212.95 L0 212.95 L0 203.88 Z" class="st2"/>
+			<text x="4" y="210.22" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>&#38;</text>		</g>
+		<g id="shape494-165" v:mID="494" v:groupContext="shape" v:layerMember="1" transform="translate(209.56,-135.351)">
+			<title>Dynamischer Verbinder.536</title>
+			<path d="M2.82 205.87 L8 205.87" class="st6"/>
+		</g>
+		<g id="shape495-170" v:mID="495" v:groupContext="shape" v:layerMember="1" transform="translate(187.192,-153.688)">
+			<title>Dynamischer Verbinder.537</title>
+			<path d="M1.08 217.57 L6.4 217.57 L6.4 222.5 L9.73 222.5" class="st6"/>
+		</g>
+		<g id="shape496-175" v:mID="496" v:groupContext="shape" v:layerMember="1" transform="translate(187.192,-130.591)">
+			<title>Dynamischer Verbinder.538</title>
+			<path d="M1.08 208.5 L6.4 208.5 L6.4 203.23 L9.73 203.23" class="st6"/>
+		</g>
+		<g id="shape498-180" v:mID="498" v:groupContext="shape" v:layerMember="0" transform="translate(121.84,-118.154)">
+			<title>Prozess.443</title>
+			<desc>Loss of vacuum</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:prompt="" v:type="7" v:format="@" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="ProcessNumber" v:lbl="Prozessnummer" v:prompt="" v:type="2" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Owner" v:lbl="Besitzer" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Function" v:lbl="Funktionsname" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+				<v:cp v:nameU="StartDate" v:lbl="Startdatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="EndDate" v:lbl="Enddatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Status" v:lbl="Status" v:prompt="" v:type="4"
+						v:format=";Nicht begonnen;In Bearbeitung;Abgeschlossen;Zurückgestellt;Auf Eingabe wartend" v:sortKey=""
+						v:invis="false" v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="DefaultWidth" v:prompt="" v:val="VT0(0.98425196850394):24"/>
+				<v:ud v:nameU="DefaultHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+				<v:ud v:nameU="ResizeTxtHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="33.1512" cy="209.325" width="66.31" height="7.25304"/>
+			<rect x="0" y="205.699" width="66.3024" height="7.25304" class="st2"/>
+			<text x="14.5" y="211.13" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Loss of vacuum</text>		</g>
+		<g id="shape499-183" v:mID="499" v:groupContext="shape" v:layerMember="0" transform="translate(24.0443,-124.165)">
+			<title>Prozess.525</title>
+			<desc>Leak in Housing</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:prompt="" v:type="7" v:format="@" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="ProcessNumber" v:lbl="Prozessnummer" v:prompt="" v:type="2" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Owner" v:lbl="Besitzer" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Function" v:lbl="Funktionsname" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+				<v:cp v:nameU="StartDate" v:lbl="Startdatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="EndDate" v:lbl="Enddatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Status" v:lbl="Status" v:prompt="" v:type="4"
+						v:format=";Nicht begonnen;In Bearbeitung;Abgeschlossen;Zurückgestellt;Auf Eingabe wartend" v:sortKey=""
+						v:invis="false" v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="DefaultWidth" v:prompt="" v:val="VT0(0.98425196850394):24"/>
+				<v:ud v:nameU="DefaultHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+				<v:ud v:nameU="ResizeTxtHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="33.1512" cy="209.325" width="66.31" height="7.25304"/>
+			<rect x="0" y="205.699" width="66.3024" height="7.25304" class="st4"/>
+			<text x="14.1" y="211.13" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Leak in Housing</text>		</g>
+		<g id="shape500-186" v:mID="500" v:groupContext="shape" v:layerMember="0" transform="translate(24.0443,-107.353)">
+			<title>Prozess.526</title>
+			<desc>Failure of vaccuum system</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:prompt="" v:type="7" v:format="@" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="ProcessNumber" v:lbl="Prozessnummer" v:prompt="" v:type="2" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Owner" v:lbl="Besitzer" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Function" v:lbl="Funktionsname" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+				<v:cp v:nameU="StartDate" v:lbl="Startdatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="EndDate" v:lbl="Enddatum" v:prompt="" v:type="5" v:format="" v:sortKey="" v:invis="false"
+						v:ask="false" v:langID="1031" v:cal="0"/>
+				<v:cp v:nameU="Status" v:lbl="Status" v:prompt="" v:type="4"
+						v:format=";Nicht begonnen;In Bearbeitung;Abgeschlossen;Zurückgestellt;Auf Eingabe wartend" v:sortKey=""
+						v:invis="false" v:ask="false" v:langID="1031" v:cal="0" v:val="VT4()"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="DefaultWidth" v:prompt="" v:val="VT0(0.98425196850394):24"/>
+				<v:ud v:nameU="DefaultHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+				<v:ud v:nameU="ResizeTxtHeight" v:prompt="" v:val="VT0(0.59055118110236):24"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="33.1512" cy="205.894" width="66.31" height="14.1147"/>
+			<rect x="0" y="198.837" width="66.3024" height="14.1147" class="st4"/>
+			<text x="10.11" y="204.09" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Failure of vaccuum <tspan
+						x="24.55" dy="1.2em" class="st5">system</tspan></text>		</g>
+		<g id="shape501-190" v:mID="501" v:groupContext="shape" v:layerMember="1" transform="translate(88.6459,-132.723)">
+			<title>Dynamischer Verbinder.528</title>
+			<path d="M1.7 217.88 L7.02 217.88 L7.02 222.19 L9.11 222.19" class="st6"/>
+		</g>
+		<g id="shape502-195" v:mID="502" v:groupContext="shape" v:layerMember="1" transform="translate(88.6459,-109.946)">
+			<title>Dynamischer Verbinder.529</title>
+			<path d="M1.7 208.49 L7.02 208.49 L7.02 203.24 L9.11 203.24" class="st6"/>
+		</g>
+		<g id="shape503-200" v:mID="503" v:groupContext="shape" v:layerMember="1" transform="translate(110.44,-128.867)">
+			<title>Dynamischer Verbinder.530</title>
+			<path d="M2.77 220.04 L8.04 220.04" class="st6"/>
+		</g>
+		<g id="shape504-205" v:mID="504" v:groupContext="shape" v:layerMember="0" transform="translate(101.118,-117.245)">
+			<title>Verzögerung.534</title>
+			<desc>&#38;</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:type="7" v:format="@" v:langID="1031"/>
+				<v:cp v:nameU="Duration" v:lbl="Dauer" v:type="2" v:langID="1031"/>
+				<v:cp v:nameU="Resources" v:lbl="Ressourcen" v:langID="1031"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="6.04726" cy="208.416" width="12.1" height="9.07089"/>
+			<path d="M0 203.88 L7.56 203.88 A4.53545 4.53545 0 0 1 7.56 212.95 L0 212.95 L0 203.88 Z" class="st2"/>
+			<text x="4" y="210.22" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>&#38;</text>		</g>
+		<g id="shape505-208" v:mID="505" v:groupContext="shape" v:layerMember="0" transform="translate(200.17,-111.576)">
+			<title>ODER- Gatter.505</title>
+			<desc>≥ 1</desc>
+			<v:custProps>
+				<v:cp v:nameU="Cost" v:lbl="Kosten" v:type="7" v:format="@" v:langID="1031"/>
+				<v:cp v:nameU="Duration" v:lbl="Dauer" v:type="2" v:langID="1031"/>
+				<v:cp v:nameU="Resources" v:lbl="Ressourcen" v:langID="1031"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+			<v:textRect cx="6.04726" cy="208.416" width="12.1" height="9.07089"/>
+			<path d="M5.24 203.88 A9.9419 9.32053 0 0 1 12.09 208.42 A9.2352 8.658 0 0 1 5.24 212.95 L0 212.95 A12.1147 11.3575 -180
+						 0 0 -0 203.88 L5.24 203.88 Z" class="st2"/>
+			<text x="2.35" y="210.82" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>≥ 1</text>		</g>
+		<g id="shape506-211" v:mID="506" v:groupContext="shape" v:layerMember="1" transform="translate(187.447,-104.235)">
+			<title>Dynamischer Verbinder.506</title>
+			<path d="M0.69 208.39 L6.01 208.39 L6.01 203.34 L10.12 203.34" class="st6"/>
+		</g>
+		<g id="shape507-216" v:mID="507" v:groupContext="shape" v:layerMember="1" transform="translate(187.447,-127.166)">
+			<title>Dynamischer Verbinder.507</title>
+			<path d="M0.69 218.34 L6.01 218.34 L6.01 221.74 L10.12 221.74" class="st6"/>
+		</g>
+		<g id="shape508-221" v:mID="508" v:groupContext="shape" v:layerMember="1" transform="translate(209.394,-109.024)">
+			<title>Dynamischer Verbinder.508</title>
+			<path d="M2.87 205.87 L7.94 205.87" class="st6"/>
+		</g>
+	</g>
+</svg>
