@@ -38,7 +38,7 @@ Opening the project sets up the search path. The `main` command launches **ReDyn
 2. Review **Rotor design results** and **Bearing design results**. Select **Inspect** for a larger rotor drawing or **Loss assessment** for this design’s mechanical and auxiliary losses.
 3. To explore a grid application, select **FCR reference design** or **FFR reference design**, then **Load reference design** in the new window.
 
-For a walkthrough with screenshots and explanations of the inputs and results, open the user manual. [PDF](user_manual/Design_Modification_User_Manual.pdf) · [Markdown](user_manual/Design_Modification_User_Manual.md)
+For a walkthrough with screenshots and explanations of the inputs and results, open the user manual. [PDF](user_manual/ReDynEs_Toolbox_User_Manual.pdf)
 
 ## Contact
 

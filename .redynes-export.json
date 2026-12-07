@@ -11,7 +11,7 @@
     },
     {
       "path": "apps/DesignModification/DesignModification.mlapp",
-      "sha256": "c518da5fd7ba2dbe14d8a8ce7265caafe729215ebeea2bc15869c8ea7682efd2"
+      "sha256": "06365f66bad6a99283b592257830cd073284782a5fcb8550455f9d2715eb6612"
     },
     {
       "path": "apps/DesignModification/DesignModificationController.p",
@@ -1034,36 +1034,12 @@
       "sha256": "2faee8468218830dec1f274b6585d4ad0c4fd979b14cddd13a8032476c14fa0b"
     },
     {
-      "path": "resources/project/13JBq9zkV9xA9fl2Oq7kiIRRRjE/cA_f6MXs9iERTC7in-wAYZj1vfYd.xml",
-      "sha256": "49e84ad9a2c1738ab115970ce96a0301758334024133781d5443118e0165e1c4"
-    },
-    {
-      "path": "resources/project/13JBq9zkV9xA9fl2Oq7kiIRRRjE/cA_f6MXs9iERTC7in-wAYZj1vfYp.xml",
-      "sha256": "96eb051ea1aac2b87f32a50b9868549c3a8c454e2496d9b26876ad1827c0262c"
-    },
-    {
-      "path": "resources/project/13JBq9zkV9xA9fl2Oq7kiIRRRjE/gfCrOUKSs7uhAxF4N9gKDFjdQ7cd.xml",
+      "path": "resources/project/13JBq9zkV9xA9fl2Oq7kiIRRRjE/tKQmsEldEQ1VwizuP-CJHD1PL4sd.xml",
       "sha256": "c64529f028b0d053cb3d00930d5ebc9725c2731dc664862b87673666bb0790e4"
     },
     {
-      "path": "resources/project/13JBq9zkV9xA9fl2Oq7kiIRRRjE/gfCrOUKSs7uhAxF4N9gKDFjdQ7cp.xml",
-      "sha256": "c6d342df376ea2e84355a2f83410d556d7d8e914aeef59cdd8a94cf516100dfd"
-    },
-    {
-      "path": "resources/project/13JBq9zkV9xA9fl2Oq7kiIRRRjE/nWPisv0opaHfIRxqxMrNRyttstkd.xml",
-      "sha256": "49e84ad9a2c1738ab115970ce96a0301758334024133781d5443118e0165e1c4"
-    },
-    {
-      "path": "resources/project/13JBq9zkV9xA9fl2Oq7kiIRRRjE/nWPisv0opaHfIRxqxMrNRyttstkp.xml",
-      "sha256": "a7838836c19b3ff534d612c77e5a9dc14a1a7dfe5ef1731ef6db50ecb9b043e4"
-    },
-    {
-      "path": "resources/project/13JBq9zkV9xA9fl2Oq7kiIRRRjE/r8rJHAhVVpczeJt0rrA13XUm-l4d.xml",
-      "sha256": "c64529f028b0d053cb3d00930d5ebc9725c2731dc664862b87673666bb0790e4"
-    },
-    {
-      "path": "resources/project/13JBq9zkV9xA9fl2Oq7kiIRRRjE/r8rJHAhVVpczeJt0rrA13XUm-l4p.xml",
-      "sha256": "a8286380fe201fd3ac54d5a2c374599ee0ac1ed41852a24ff5a5cc0a93c34e8d"
+      "path": "resources/project/13JBq9zkV9xA9fl2Oq7kiIRRRjE/tKQmsEldEQ1VwizuP-CJHD1PL4sp.xml",
+      "sha256": "a5af7a11986ede8060924612aec26b3ebad165ac942a4c4a138e984095cb693c"
     },
     {
       "path": "resources/project/13Vc1GLK-Xp7fnBIS0QVRuXTohc/SRT5CAyUburLBQi-aP8niYVytIcd.xml",
@@ -2168,14 +2144,6 @@
     {
       "path": "resources/project/EEtUlUb-dLAdf0KpMVivaUlztwA/f9repzNhJYM7Vt5PAd4MGl-YDtkp.xml",
       "sha256": "eca9c699605e08d32f906839cb43c81a83d19619564dc5dd0310a88047e4a0be"
-    },
-    {
-      "path": "resources/project/EEtUlUb-dLAdf0KpMVivaUlztwA/g-IlflygDs8essHKoMH11eHq5hAd.xml",
-      "sha256": "658c5803a2f2448ff77d3b7af7585a3afab0c43feeacc7976dbed3bf4449f00e"
-    },
-    {
-      "path": "resources/project/EEtUlUb-dLAdf0KpMVivaUlztwA/g-IlflygDs8essHKoMH11eHq5hAp.xml",
-      "sha256": "6475d6564e22bf9d1077bd38b09334d4ffcb72c7ad86854e051c8d899cf8c5ab"
     },
     {
       "path": "resources/project/EEtUlUb-dLAdf0KpMVivaUlztwA/gAU-EUK_veqdT1ZXZveBzDSwnJId.xml",
@@ -4958,68 +4926,12 @@
       "sha256": "d689a2a4cf42fcfe7782dc3d0f8fd0543a0930c25799163f5ba1837ee5cc3eb7"
     },
     {
-      "path": "resources/project/nWPisv0opaHfIRxqxMrNRyttstk/4LTVXe4F00k-snShXqkASCtKAEUd.xml",
-      "sha256": "49e84ad9a2c1738ab115970ce96a0301758334024133781d5443118e0165e1c4"
-    },
-    {
-      "path": "resources/project/nWPisv0opaHfIRxqxMrNRyttstk/4LTVXe4F00k-snShXqkASCtKAEUp.xml",
-      "sha256": "c85bea7e150f0c4a23df17ecf5b711d5cb1310d6ad6a9e74f5e1e48f70266266"
-    },
-    {
-      "path": "resources/project/nWPisv0opaHfIRxqxMrNRyttstk/9G-5apG0hCINjT3k0RBB2GIg7Rod.xml",
-      "sha256": "49e84ad9a2c1738ab115970ce96a0301758334024133781d5443118e0165e1c4"
-    },
-    {
-      "path": "resources/project/nWPisv0opaHfIRxqxMrNRyttstk/9G-5apG0hCINjT3k0RBB2GIg7Rop.xml",
-      "sha256": "babd6e244dddeae6bec81e2193074164818628566d2ad264bb0eae27bf5a5397"
-    },
-    {
-      "path": "resources/project/nWPisv0opaHfIRxqxMrNRyttstk/KxrlR3tI56WSCDXikTLgYsKWeZ0d.xml",
-      "sha256": "49e84ad9a2c1738ab115970ce96a0301758334024133781d5443118e0165e1c4"
-    },
-    {
-      "path": "resources/project/nWPisv0opaHfIRxqxMrNRyttstk/KxrlR3tI56WSCDXikTLgYsKWeZ0p.xml",
-      "sha256": "1c161e23f64aa62c5c93526ef80821d757eefa17e37d74fed8b6889311eb2413"
-    },
-    {
-      "path": "resources/project/nWPisv0opaHfIRxqxMrNRyttstk/RN7gWLld3rEAIlYRKWwqh8uXQj0d.xml",
-      "sha256": "49e84ad9a2c1738ab115970ce96a0301758334024133781d5443118e0165e1c4"
-    },
-    {
-      "path": "resources/project/nWPisv0opaHfIRxqxMrNRyttstk/RN7gWLld3rEAIlYRKWwqh8uXQj0p.xml",
-      "sha256": "4513c9624d514d1698bf0c8b1c6631baa3a4d1ff85387b031c2a30fbfbbc70d6"
-    },
-    {
-      "path": "resources/project/nWPisv0opaHfIRxqxMrNRyttstk/VVg5hFztWXPl-Q7Vfq9OC6zNHB0d.xml",
-      "sha256": "49e84ad9a2c1738ab115970ce96a0301758334024133781d5443118e0165e1c4"
-    },
-    {
-      "path": "resources/project/nWPisv0opaHfIRxqxMrNRyttstk/VVg5hFztWXPl-Q7Vfq9OC6zNHB0p.xml",
-      "sha256": "721ceff7c088f1e57069b20f19bb65f3925519c2b6ecdb14692543404c19c561"
-    },
-    {
       "path": "resources/project/nWPisv0opaHfIRxqxMrNRyttstk/Wcm3LPL_qOK9PgcKVTSs9gs1TD4d.xml",
       "sha256": "49e84ad9a2c1738ab115970ce96a0301758334024133781d5443118e0165e1c4"
     },
     {
       "path": "resources/project/nWPisv0opaHfIRxqxMrNRyttstk/Wcm3LPL_qOK9PgcKVTSs9gs1TD4p.xml",
       "sha256": "2faee8468218830dec1f274b6585d4ad0c4fd979b14cddd13a8032476c14fa0b"
-    },
-    {
-      "path": "resources/project/nWPisv0opaHfIRxqxMrNRyttstk/d1H2zA3MH_yydEOcu383vU8_wi8d.xml",
-      "sha256": "49e84ad9a2c1738ab115970ce96a0301758334024133781d5443118e0165e1c4"
-    },
-    {
-      "path": "resources/project/nWPisv0opaHfIRxqxMrNRyttstk/d1H2zA3MH_yydEOcu383vU8_wi8p.xml",
-      "sha256": "c18a4d8ee8cf63c277ca4a2613657dcb6882709a3632f54e38bf706943ef90f6"
-    },
-    {
-      "path": "resources/project/nWPisv0opaHfIRxqxMrNRyttstk/dnenxaFxFC-ETVpIRL1BHXskuGQd.xml",
-      "sha256": "49e84ad9a2c1738ab115970ce96a0301758334024133781d5443118e0165e1c4"
-    },
-    {
-      "path": "resources/project/nWPisv0opaHfIRxqxMrNRyttstk/dnenxaFxFC-ETVpIRL1BHXskuGQp.xml",
-      "sha256": "0471f0e60ca2d1b648f96b33d5bf2f04e3800433319722f8c4729b853e58cab8"
     },
     {
       "path": "resources/project/oN2gxXY0XVJFRDwzZQ8j1ZxilM8/6EB9NtQeQpa85bljx9KGkQeDbCEd.xml",
@@ -6690,40 +6602,8 @@
       "sha256": "a43dcf90459f8b1c33e9f0a64f734ac65c9963bea29a2e94d60d894ff5ddf4b8"
     },
     {
-      "path": "user_manual/Design_Modification_User_Manual.md",
-      "sha256": "7d0c876a5de610862b4bb4d67ad032556b7c543312c630f92969d5838a46873d"
-    },
-    {
-      "path": "user_manual/Design_Modification_User_Manual.pdf",
-      "sha256": "52ba3c93fb3612cf7b048629d6d01daf6bd34152e23537eadff233a85fb17927"
-    },
-    {
-      "path": "user_manual/images/design-losses.png",
-      "sha256": "bf4604677c2cd462995a60b5d3c24f8073c242d7e2a0d4559b753de0e939e0f8"
-    },
-    {
-      "path": "user_manual/images/fault-tree.png",
-      "sha256": "211c7be2db33961a922b8113bedcf7448f5a55ee92891eb0375837047bde90a6"
-    },
-    {
-      "path": "user_manual/images/home.png",
-      "sha256": "8b5da5a1cfe33ccffc558cc3f879a323742fb9964f3b20809e1e160fbe53c0ba"
-    },
-    {
-      "path": "user_manual/images/overall-losses.png",
-      "sha256": "47a17ac21c6295bd9d0ed2fef3754bb314400e8fbcde05d77296ad1d60f9857b"
-    },
-    {
-      "path": "user_manual/images/reference.png",
-      "sha256": "0953297ca2a18f0d9d348925bffdec4c10af285a08b92ab9319d08a73094cc4e"
-    },
-    {
-      "path": "user_manual/images/results.png",
-      "sha256": "4dd810e4cb6569192d15790b944157d7e2e7c5aae66ace177d3ccf562793770f"
-    },
-    {
-      "path": "user_manual/images/steel-tree.png",
-      "sha256": "62d96cb89247223540fd1fd56ab56d2c7d2b14d8f1b64f3466501a815425a5cb"
+      "path": "user_manual/ReDynEs_Toolbox_User_Manual.pdf",
+      "sha256": "36c5c75edea53e69da4744d00057b9913b097990cfafc7aaabfcc7e3da5f5d9e"
     }
   ]
 }
