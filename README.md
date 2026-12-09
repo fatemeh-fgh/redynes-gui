@@ -2,9 +2,18 @@
 
 This MATLAB app was developed for TU Dresden’s ReDynEs project to explore flywheel energy storage designs. Enter the power, energy capacity and speed you need, then examine the resulting rotor and bearings, vibration behaviour, estimated cost and power losses. [ReDynEs project at TU Dresden](https://tu-dresden.de/ing/maschinenwesen/imd/bm/forschung/forschungsprojekte-1/redynes-nachwuchsforschergruppe)
 
-## Download the app
+## Install the standalone app
 
-This distribution runs in MATLAB and has been tested with **MATLAB R2025b**. It includes the App Designer interfaces, MATLAB P-code, reference designs and user manual. The figure files use Git Large File Storage (Git LFS).
+You can run ReDynEs Design Modification without a MATLAB license. Download the v1.0.0 installer for your operating system:
+
+- [Windows 64-bit (Intel or AMD)](https://github.com/fatemeh-fgh/redynes-gui/releases/download/v1.0.0/ReDynEsDesignInstaller-windows-x86_64.zip)
+- [Linux 64-bit (Intel or AMD)](https://github.com/fatemeh-fgh/redynes-gui/releases/download/v1.0.0/ReDynEsDesignInstaller-linux-x86_64.zip)
+
+Extract the ZIP and open `INSTALL.md` for instructions on installing and launching the app. Keep an internet connection during setup so the installer can download MATLAB Runtime R2025b if needed.
+
+## Run the app in MATLAB
+
+If you already use MATLAB, download or clone the project using one of the options below. This distribution has been tested with **MATLAB R2025b**. It includes the App Designer interfaces, MATLAB P-code, reference designs and user manual. The figure files use Git Large File Storage (Git LFS).
 
 ### Download a ZIP
 
@@ -21,7 +30,7 @@ cd redynes-gui
 git lfs pull
 ```
 
-## Run it in MATLAB
+### Launch from MATLAB
 
 Set the MATLAB **Current Folder** to the extracted or cloned folder containing `ReDynEsGUI.prj`. In the **Command Window**, run:
 
